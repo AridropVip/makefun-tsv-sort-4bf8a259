@@ -1,1 +1,1 @@
-import*as fs from'fs';let f=fs.readdirSync`/input`[0],k=r=>r.split`\t`[1].replace(/\d+/g,m=>m.padStart(99,0));fs.writeFileSync('/output/'+f.replace('.in','.out'),(''+fs.readFileSync('/input/'+f)).split`\n`.slice(0,-1).sort((a,b)=>(k(a)>k(b))-(k(a)<k(b))).join`\n`+'\n')
+import*as fs from'fs';let f=fs.readdirSync('/input')[0],k=r=>r.split`\t`[1].replace(/\d+/g,m=>m.padStart(99,0));fs.writeFileSync('/output/'+f.replace('.in','.out'),(''+fs.readFileSync('/input/'+f)).split`\n`.slice(0,-1).sort((a,b)=>(k(a)>k(b))-(k(a)<k(b))).join`\n`+'\n')
